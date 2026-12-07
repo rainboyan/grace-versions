@@ -66,9 +66,9 @@ But Grace can generate all versions of Grails and Grace in one CLI, so you can j
 
 ```
 grace create-app app.versions \\
-      --grace-version=2023.0.0 \\
-      --version-prev=2022.1.0,2022.2.0 \\
-      --version-next=2023.1.0,2024.2.0 \\
+      --grace-version=$graceVersion \\
+      --version-prev=${prevVersions.join(',')} \\
+      --version-next=${nextVersions.join(',')} \\
       --template ./scripts/generator.groovy \\
       --force --enable-preview
 ```
