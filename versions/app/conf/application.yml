@@ -14,22 +14,13 @@ spring:
             check-template-location: false
     devtools:
         restart:
+            additional-paths: app/boot,app/conf,app/controllers,app/i18n
             additional-exclude:
-                - '*.gsp'
-                - '**/*.gsp'
-                - '*.gson'
-                - '**/*.gson'
-                - 'logback.groovy'
-                - '*.properties'
+                - 'application*.yml'
+                - 'messages*.properties'
+                - '**/*.groovy'
     jpa:
         open-in-view: false
-management:
-    endpoints:
-        enabled-by-default: true
-        web:
-            base-path: '/actuator'
-            exposure:
-                include: '*'
 
 ---
 hibernate:

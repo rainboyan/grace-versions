@@ -1,0 +1,7 @@
+grails:
+    profile: web
+    app:
+        name: versions
+        version: 0.0.1-SNAPSHOT
+    codegen:
+        defaultPackage: app
